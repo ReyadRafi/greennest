@@ -33,17 +33,17 @@ export default function Home() {
     {
       name: 'Sarah Johnson',
       specialty: 'Botanist & Plant Care Specialist',
-      image: 'https://placehold.co/400x400/4CAF50/white?text=SJ'
+      image: 'https://lf.dealmakersforums.com/wp-content/uploads/2023/07/Johnson_Official_1-1383x1536.jpg'
     },
     {
       name: 'Michael Chen',
       specialty: 'Indoor Plant Designer',
-      image: 'https://placehold.co/400x400/4CAF50/white?text=MC'
+      image: 'https://harvardtechnologyreview.com/wp-content/uploads/2023/10/image.jpeg'
     },
     {
       name: 'Emily Rodriguez',
       specialty: 'Plant Health Consultant',
-      image: 'https://placehold.co/400x400/4CAF50/white?text=ER'
+      image: 'https://assets.civicengine.com/uploads/candidate/headshot/399595/399595.jpg'
     }
   ];
 
@@ -172,7 +172,7 @@ export default function Home() {
             <div className="flex flex-col md:flex-row items-center gap-8">
               <div className="md:w-1/2">
                 <img
-                  src="https://placehold.co/600x400/4CAF50/white?text=Plant+Decor+Ideas"
+                  src="https://thedecorkart.com/cdn/shop/articles/Eco-Friendly_Decor_Ideas_for_a_Sustainable_Home.jpg?v=1716142458&width=1000"
                   alt="Plant Decor"
                   className="rounded-lg w-full"
                 />
@@ -197,7 +197,7 @@ export default function Home() {
       </section>
 
       {/* Plant of the Week */}
-      <section className="py-16 bg-primary-600 text-white">
+      <section className="py-16 bg-primary-600 text-white lg:px-20">
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row items-center justify-between">
             <div className="md:w-1/2 mb-8 md:mb-0">
@@ -227,9 +227,9 @@ export default function Home() {
             </div>
             <div className="md:w-1/2">
               <img
-                src="https://placehold.co/600x400/4CAF50/white?text=Monstera+Deliciosa"
+                src="https://nurserynisarga.in/wp-content/uploads/2025/01/decore-img.webp"
                 alt="Monstera Deliciosa"
-                className="rounded-lg shadow-2xl w-full"
+                className="rounded-lg shadow-2xl w-full lg:w-3/4 mx-auto"
               />
             </div>
           </div>
