@@ -24,6 +24,7 @@ export default function PlantCard({ plant, showDetailsButton = true }) {
   };
 
   return (
+    <div className="plant-card group mx-auto">
     <div className="card group">
       <div className="relative overflow-hidden">
         <img
@@ -68,5 +69,6 @@ export default function PlantCard({ plant, showDetailsButton = true }) {
         )}
       </div>
     </div>
+</div>
   );
 }

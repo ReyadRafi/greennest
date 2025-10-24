@@ -15,7 +15,7 @@ export default function Plants() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:px-20 gap-8">
           {plantsData.map(plant => (
             <PlantCard key={plant.plantId} plant={plant} />
           ))}

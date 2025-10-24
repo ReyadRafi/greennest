@@ -7,7 +7,6 @@ export default function Home() {
   const [topRatedPlants, setTopRatedPlants] = useState([]);
 
   useEffect(() => {
-    // Filter top rated plants (rating > 4.7)
     const topRated = plantsData.filter(plant => plant.rating > 4.7);
     setTopRatedPlants(topRated);
   }, []);
@@ -92,7 +91,7 @@ export default function Home() {
             Discover our most loved plants that bring life and freshness to any indoor space.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:px-20">
             {topRatedPlants.map(plant => (
               <PlantCard key={plant.plantId} plant={plant} />
             ))}
