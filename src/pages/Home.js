@@ -74,7 +74,7 @@ export default function Home() {
               <img
                 src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?ixlib=rb-1.2.1&w=800&h=600&fit=crop"
                 alt="Indoor Plants"
-                className="rounded-lg shadow-2xl w-full"
+                className="rounded-lg shadow-2xl w-full lg:w-7/8 mx-auto"
               />
             </div>
           </div>
@@ -91,7 +91,7 @@ export default function Home() {
             Discover our most loved plants that bring life and freshness to any indoor space.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:px-20">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:px-20 gap-8">
             {topRatedPlants.map(plant => (
               <PlantCard key={plant.plantId} plant={plant} />
             ))}
