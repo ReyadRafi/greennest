@@ -37,7 +37,6 @@ export default function Header() {
     <header className="bg-white shadow-md sticky top-0 z-50">
       <div className="container mx-auto px-4">
         <nav className="flex justify-between items-center py-4">
-          {/* Logo - Fixed to show GreenNest on all screens */}
           <Link 
             to="/" 
             className="flex items-center space-x-2 text-xl font-bold text-primary-800"
@@ -70,7 +69,7 @@ export default function Header() {
             )}
           </div>
 
-          {/* Desktop Auth Buttons / User Menu */}
+          {/* User Menu */}
           <div className="hidden md:flex items-center space-x-4">
             {!currentUser ? (
               <>
@@ -128,8 +127,6 @@ export default function Header() {
               </div>
             )}
           </div>
-
-          {/* Mobile Menu Button */}
           <div className="flex md:hidden items-center space-x-2">
             {currentUser && (
               <div className="relative" ref={dropdownRef}>
