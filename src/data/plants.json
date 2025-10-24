@@ -1,0 +1,98 @@
+[
+  {
+    "plantId": 1,
+    "plantName": "Snake Plant",
+    "category": "Air Purifier",
+    "price": 25,
+    "rating": 4.8,
+    "availableStock": 15,
+    "careLevel": "Easy",
+    "description": "Also known as Sansevieria, this hardy plant is perfect for beginners. It purifies air by removing toxins and thrives in low light conditions with minimal watering.",
+    "image": "https://images.pexels.com/photos/1964470/pexels-photo-1964470.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 2,
+    "plantName": "Peace Lily",
+    "category": "Flowering",
+    "price": 32,
+    "rating": 4.6,
+    "availableStock": 8,
+    "careLevel": "Moderate",
+    "description": "Beautiful white flowers that bloom throughout the year. Excellent for removing airborne toxins and adding elegance to any room.",
+    "image": "https://images.pexels.com/photos/6208087/pexels-photo-6208087.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "providerName": "Bloom Haven"
+  },
+  {
+    "plantId": 3,
+    "plantName": "Fiddle Leaf Fig",
+    "category": "Statement Plant",
+    "price": 45,
+    "rating": 4.5,
+    "availableStock": 6,
+    "careLevel": "Moderate",
+    "description": "Large, glossy violin-shaped leaves make this plant a stunning focal point. Prefers bright, indirect light and consistent care.",
+    "image": "https://images.pexels.com/photos/6208086/pexels-photo-6208086.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "providerName": "Leafy Designs"
+  },
+  {
+    "plantId": 4,
+    "plantName": "ZZ Plant",
+    "category": "Low Maintenance",
+    "price": 28,
+    "rating": 4.9,
+    "availableStock": 20,
+    "careLevel": "Easy",
+    "description": "Extremely drought-tolerant with glossy green leaves. Thrives in low light and requires very little attention, perfect for offices.",
+    "image": "https://images.pexels.com/photos/4425205/pexels-photo-4425205.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 5,
+    "plantName": "Monstera Deliciosa",
+    "category": "Tropical",
+    "price": 38,
+    "rating": 4.7,
+    "availableStock": 10,
+    "careLevel": "Moderate",
+    "description": "Famous for its unique split leaves. This tropical beauty adds a dramatic, jungle-like feel to any indoor space.",
+    "image": "https://images.pexels.com/photos/3094225/pexels-photo-3094225.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "providerName": "Tropical Greens"
+  },
+  {
+    "plantId": 6,
+    "plantName": "Golden Pothos",
+    "category": "Trailing",
+    "price": 18,
+    "rating": 4.8,
+    "availableStock": 25,
+    "careLevel": "Easy",
+    "description": "Fast-growing vine with heart-shaped leaves. Excellent for hanging baskets and very forgiving of occasional neglect.",
+    "image": "https://images.pexels.com/photos/1903965/pexels-photo-1903965.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "providerName": "Vine & Co"
+  },
+  {
+    "plantId": 7,
+    "plantName": "Rubber Plant",
+    "category": "Air Purifier",
+    "price": 35,
+    "rating": 4.6,
+    "availableStock": 7,
+    "careLevel": "Easy",
+    "description": "Large, dark green leaves with a rubbery texture. Excellent for removing indoor air pollutants and very low maintenance.",
+    "image": "https://images.pexels.com/photos/2123482/pexels-photo-2123482.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 8,
+    "plantName": "Spider Plant",
+    "category": "Pet Friendly",
+    "price": 15,
+    "rating": 4.7,
+    "availableStock": 18,
+    "careLevel": "Easy",
+    "description": "Produces baby spiderettes that hang down like spiders on a web. Safe for pets and excellent for beginners.",
+    "image": "https://images.pexels.com/photos/4503752/pexels-photo-4503752.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "providerName": "Bloom Haven"
+  }
+]
