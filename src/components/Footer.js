@@ -22,11 +22,21 @@ export default function Footer() {
       <div>
         <h3 className="text-lg font-semibold mb-4">Quick Links</h3>
         <ul className="space-y-2">
-          <li><Link to="/" className="text-primary-200 hover:text-white">Home</Link></li>
-          <li><Link to="/plants" className="text-primary-200 hover:text-white">Plants</Link></li>
-          <li><a href="#" className="text-primary-200 hover:text-white">About Us</a></li>
-          <li><a href="#" className="text-primary-200 hover:text-white">Contact</a></li>
-          <li><a href="#" className="text-primary-200 hover:text-white">Privacy Policy</a></li>
+          <li>
+  <a href="/about" className="text-primary-200 hover:text-white transition-colors">
+    About Us
+  </a>
+</li>
+<li>
+  <a href="/contact" className="text-primary-200 hover:text-white transition-colors">
+    Contact
+  </a>
+</li>
+<li>
+  <a href="/privacy" className="text-primary-200 hover:text-white transition-colors">
+    Privacy Policy
+  </a>
+</li>
         </ul>
       </div>
 

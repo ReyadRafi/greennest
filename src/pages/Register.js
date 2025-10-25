@@ -53,7 +53,7 @@ export default function Register() {
       setError('');
       setLoading(true);
       
-      const { user } = await signup(formData.email, formData.password);
+      await signup(formData.email, formData.password);
       
       if (formData.name || formData.photoURL) {
         await updateUserProfile({
