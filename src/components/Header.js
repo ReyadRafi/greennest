@@ -23,7 +23,6 @@ export default function Header() {
     }
   };
 
-  // Desktop dropdown close handler
   useEffect(() => {
     function handleDesktopClickOutside(event) {
       if (desktopDropdownRef.current && !desktopDropdownRef.current.contains(event.target)) {
@@ -37,7 +36,6 @@ export default function Header() {
     };
   }, []);
 
-  // Mobile dropdown close handler
   useEffect(() => {
     function handleMobileClickOutside(event) {
       if (mobileDropdownRef.current && !mobileDropdownRef.current.contains(event.target)) {
@@ -149,7 +147,6 @@ export default function Header() {
           {/* Mobile Menu Button */}
           <div className="flex md:hidden items-center space-x-2">
             {currentUser ? (
-              // Show user avatar when logged in
               <div className="relative" ref={mobileDropdownRef}>
                 <button
                   onClick={() => setMobileDropdownOpen(!mobileDropdownOpen)}
@@ -186,7 +183,6 @@ export default function Header() {
                 )}
               </div>
             ) : (
-              // Show Login/Register buttons when logged out
               <div className="flex items-center space-x-2">
                 <Link 
                   to="/login" 
