@@ -4,32 +4,50 @@ import { useAuth } from '../context/AuthContext';
 
 export default function Header() {
   const { currentUser, logout } = useAuth();
-  const [dropdownOpen, setDropdownOpen] = useState(false);
+  const [desktopDropdownOpen, setDesktopDropdownOpen] = useState(false);
+  const [mobileDropdownOpen, setMobileDropdownOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const dropdownRef = useRef(null);
+  const desktopDropdownRef = useRef(null);
+  const mobileDropdownRef = useRef(null);
   const navigate = useNavigate();
 
   const handleLogout = async () => {
     try {
       await logout();
       navigate('/');
-      setDropdownOpen(false);
+      setDesktopDropdownOpen(false);
+      setMobileDropdownOpen(false);
       setMobileMenuOpen(false);
     } catch (error) {
       console.error('Failed to log out', error);
     }
   };
 
+  // Desktop dropdown close handler
   useEffect(() => {
-    function handleClickOutside(event) {
-      if (dropdownRef.current && !dropdownRef.current.contains(event.target)) {
-        setDropdownOpen(false);
+    function handleDesktopClickOutside(event) {
+      if (desktopDropdownRef.current && !desktopDropdownRef.current.contains(event.target)) {
+        setDesktopDropdownOpen(false);
       }
     }
 
-    document.addEventListener('mousedown', handleClickOutside);
+    document.addEventListener('mousedown', handleDesktopClickOutside);
     return () => {
-      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('mousedown', handleDesktopClickOutside);
+    };
+  }, []);
+
+  // Mobile dropdown close handler
+  useEffect(() => {
+    function handleMobileClickOutside(event) {
+      if (mobileDropdownRef.current && !mobileDropdownRef.current.contains(event.target)) {
+        setMobileDropdownOpen(false);
+      }
+    }
+
+    document.addEventListener('mousedown', handleMobileClickOutside);
+    return () => {
+      document.removeEventListener('mousedown', handleMobileClickOutside);
     };
   }, []);
 
@@ -69,7 +87,7 @@ export default function Header() {
             )}
           </div>
 
-          {/* User Menu */}
+          {/* Desktop User Menu */}
           <div className="hidden md:flex items-center space-x-4">
             {!currentUser ? (
               <>
@@ -87,9 +105,9 @@ export default function Header() {
                 </Link>
               </>
             ) : (
-              <div className="relative" ref={dropdownRef}>
+              <div className="relative" ref={desktopDropdownRef}>
                 <button
-                  onClick={() => setDropdownOpen(!dropdownOpen)}
+                  onClick={() => setDesktopDropdownOpen(!desktopDropdownOpen)}
                   className="flex items-center space-x-2 focus:outline-none"
                 >
                   <img
@@ -99,7 +117,7 @@ export default function Header() {
                   />
                 </button>
 
-                {dropdownOpen && (
+                {desktopDropdownOpen && (
                   <div className="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg py-2 z-50">
                     <div className="px-4 py-2 border-b border-gray-100">
                       <p className="text-sm font-medium text-gray-900">
@@ -112,7 +130,7 @@ export default function Header() {
                     <Link
                       to="/profile"
                       className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50"
-                      onClick={() => setDropdownOpen(false)}
+                      onClick={() => setDesktopDropdownOpen(false)}
                     >
                       My Profile
                     </Link>
@@ -127,11 +145,14 @@ export default function Header() {
               </div>
             )}
           </div>
+
+          {/* Mobile Menu Button */}
           <div className="flex md:hidden items-center space-x-2">
-            {currentUser && (
-              <div className="relative" ref={dropdownRef}>
+            {currentUser ? (
+              // Show user avatar when logged in
+              <div className="relative" ref={mobileDropdownRef}>
                 <button
-                  onClick={() => setDropdownOpen(!dropdownOpen)}
+                  onClick={() => setMobileDropdownOpen(!mobileDropdownOpen)}
                   className="flex items-center space-x-1 focus:outline-none"
                 >
                   <img
@@ -141,7 +162,7 @@ export default function Header() {
                   />
                 </button>
 
-                {dropdownOpen && (
+                {mobileDropdownOpen && (
                   <div className="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg py-2 z-50">
                     <div className="px-4 py-2 border-b border-gray-100">
                       <p className="text-sm font-medium text-gray-900">
@@ -151,7 +172,7 @@ export default function Header() {
                     <Link
                       to="/profile"
                       className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50"
-                      onClick={() => setDropdownOpen(false)}
+                      onClick={() => setMobileDropdownOpen(false)}
                     >
                       My Profile
                     </Link>
@@ -163,6 +184,22 @@ export default function Header() {
                     </button>
                   </div>
                 )}
+              </div>
+            ) : (
+              // Show Login/Register buttons when logged out
+              <div className="flex items-center space-x-2">
+                <Link 
+                  to="/login" 
+                  className="btn-outline text-sm"
+                >
+                  Login
+                </Link>
+                <Link 
+                  to="/register" 
+                  className="btn-primary text-sm"
+                >
+                  Register
+                </Link>
               </div>
             )}
             
@@ -193,23 +230,14 @@ export default function Header() {
               >
                 Plants
               </Link>
-              {!currentUser && (
-                <>
-                  <Link 
-                    to="/login" 
-                    className="btn-outline text-center"
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    Login
-                  </Link>
-                  <Link 
-                    to="/register" 
-                    className="btn-primary text-center"
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    Register
-                  </Link>
-                </>
+              {currentUser && (
+                <Link 
+                  to="/profile" 
+                  className="text-gray-700 hover:text-primary-600 font-medium py-2"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  My Profile
+                </Link>
               )}
             </div>
           </div>
